@@ -78,5 +78,3 @@ Custom classes, ID (module position (for module position element only)).
 2. Messages (Core Joomla, non-repeatable)
 3. Banner (Astroid Feature, non-repeatable)
 4. Module(s) (Core Joomla, repeatable)
-
-[![Layout Manager Setting](https://img.youtube.com/vi/ZNUrrT5__ns/0.jpg)](https://www.youtube.com/watch?v=ZNUrrT5__ns)

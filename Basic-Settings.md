@@ -1,3 +1,5 @@
+# Preloader 
+
 This option allows you to enable or disable the preloader for the site. It is displayed while the content is being loaded.
 
 Starting astroid 2.2.3, you can select either an image or any animation from the animations library or can even choose from the FontAwesome’s animation library as a preloader type. The image option let’s you display either your logo or any other image (gif animations and such), while the page is being loaded.

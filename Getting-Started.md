@@ -21,6 +21,8 @@ Its a powerful framework for designers & developers to create responsive, fast &
 
 # Layout Manager for Dummies
 
+![](https://i.imgur.com/BewsbYp.jpeg)
+
 The layout manager in Astroid is one of the core engines that drives Astroid and it’s can be cumbersome at times with so many options. We will use this tutorial to simplify it and go through all the available options.
 In the above image you can see different colors and numbers representing settings for different areas in the Layout Manager.
 

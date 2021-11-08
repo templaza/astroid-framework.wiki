@@ -53,28 +53,28 @@ ___Rows (Inside each section, you can have unlimited rows, rows stand vertically
 _____Columns (Inside each row, you can have a maximum of 12 columns, this is based on standard bootstrap Grid system, Columns are horizontal containers.)
 _______Elements (Inside each column you can have unlimited elements, elements stand vertically inside the column.)
 
- Animations, Custom Background options & Responsive settings are available for sections, columns and elements.
+> Animations, Custom Background options & Responsive settings are available for sections, columns and elements.
 
-    You can move elements within the columns.
-    You can move columns within the section.
-    You can move sections within the layout.
+> You can move elements within the columns.
+> You can move columns within the section.
+> You can move sections within the layout.
 
-    Section level settings
-    Custom classes, ID and layout overrides
-    Custom colors
-    Row Level Settings
-    Custom classes & ID
-    Column level settings
-    Custom classes & ID
-    Custom colors
-    Element level settings
-    Custom classes, ID (module position (for module position element only)).
+1. Section level settings
+Custom classes, ID and layout overrides
+Custom colors
+2. Row Level Settings
+Custom classes & ID
+3. Column level settings
+Custom classes & ID
+Custom colors
+4. Element level settings
+Custom classes, ID (module position (for module position element only)).
 
 4 type of elements
 
-    Component (Core Joomla, non-repeatable)
-    Messages (Core Joomla, non-repeatable)
-    Banner (Astroid Feature, non-repeatable)
-    Module(s) (Core Joomla, repeatable)
+1. Component (Core Joomla, non-repeatable)
+2. Messages (Core Joomla, non-repeatable)
+3. Banner (Astroid Feature, non-repeatable)
+4. Module(s) (Core Joomla, repeatable)
 
 

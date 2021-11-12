@@ -45,3 +45,21 @@ Set the hamburger icon color for the Mobile Menu.
 7. Active Hamburger Icon Color
 Set the active hamburger icon color for the Mobile Menu.
 
+# Body Color
+
+![](https://i.imgur.com/lFy1l7G.jpeg)
+
+Here you can configure color settings for the body.
+
+1. Background Color
+Allows you to set the default Background color for the body for the whole site.
+
+2. Text Color
+Set the Text color of the Body Content.
+
+3. Link Color
+Set the color of the link in the Body Content.
+
+4. Link Hover Color
+Set the color for hovered links; links hover when the mouse moves over it.
+

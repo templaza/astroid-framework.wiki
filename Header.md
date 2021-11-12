@@ -1,6 +1,7 @@
 # Header
 Choose whether you want to display the header or not. If enabled then you have the following options:
-![Header element](https://imgur.com/hJWoDB7)
+https://imgur.com/hJWoDB7
+
 1. Module Position: Provide the position where you want to display the header at frontend.
 2. Header Mode: Provide the position where you want to display the header at frontend.
 

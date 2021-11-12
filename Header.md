@@ -138,6 +138,7 @@ Off-Canvas menu- Choose whether you want to display the off-canvas menu or not. 
 
 ![](https://i.imgur.com/Qzu63G8.png)
 
+***
 # Animation
 ![](https://i.imgur.com/qV0bt9p.png)
 
@@ -150,6 +151,6 @@ Again a highly requested option in Astroid was to customize the Offcanvas hambur
 
 Yes, you now have the ability to customize that off-canvas icon using these simple overridable steps:-
 
-Copy the files from this folder(JOOMLA_ROOT/libraries/astroid/framework/frontend/offcanvas) to this folder(JOOMLA_ROOT/templates/YOUR_TEMPLATE/html/frontend/offcanvas).
-Make the changes in the copied files.
-And it’s done, the changes made in those files with be reflected on your frontend just make sure to clear the cache as well.
+1. Copy the files from this folder(JOOMLA_ROOT/libraries/astroid/framework/frontend/offcanvas) to this folder(JOOMLA_ROOT/templates/YOUR_TEMPLATE/html/frontend/offcanvas).
+2. Make the changes in the copied files.
+3. And it’s done, the changes made in those files with be reflected on your frontend just make sure to clear the cache as well.

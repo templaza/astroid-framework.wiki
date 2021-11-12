@@ -135,4 +135,5 @@ Off-Canvas menu- Choose whether you want to display the off-canvas menu or not. 
 **Off-Canvas Animation**: Select how you want the off-canvas menu to open that is either Slide on Top, Push or Reveal animations.
 
 **Off-Canvas Direction**: You can choose between Left and Right for the position from where you want to open the Off-Canvas menu.
+
 ![](https://i.imgur.com/Qzu63G8.png)

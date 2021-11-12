@@ -10,6 +10,7 @@ a). Horizontal Menu Mode – Here you have 3 different modes:
 * Left– The logo and the menu items are positioned to the left and the header block is to the right
 * Center– Here the logo is to the left, menu items in the center and header block is on the right
 * Right– Here the logo is to the left, the menu items and header block are to the right
+
 b). Header Block 1– Choose what you want to display in the header blocks from the given options in the dropdown that is:
 * Blank– Leave a blank space
 * Module Position– Publish a module whose position you can choose in the next option Block Position 1
@@ -24,12 +25,15 @@ a). Stacked Menu Mode– Here you have 3 different modes:
 * Stacked Center– The logo, menu items, and the header block are all aligned together vertically one on top of the other. You can again choose the content for the header block in the next option:
 * Stacked Separated– Here the logo and two header blocks are in the center.
 * Stacked Divided– Here the logo is to the left, menu items in the center and header block is on the right
+
 b). Odd number menu item position– When you select Stacked Separated it displays an extra option of Odd number menu item position to select where you want to display the extra menu item:
 Select where you want to place the extra menu item in case of Odd number of menu items.
+
 c). Header Block 1– Here you have 3 different modes:
 * Blank– Leave a blank space
 * Module Position– Publish a module whose position you can choose from the dropdown Block Position 1
 * Custom HTML– You can also publish a custom HTML in the header block, simply writing your code in the next option Block 1 Custom HTML
+
 d). Header Block 2– Here you have 3 different modes:
 * Blank– Leave a blank space
 * Module Position– Publish a module whose position you can choose from the dropdown Block Position 2
@@ -40,6 +44,7 @@ _If you choose the Sidebar Menu mode then you have the following options:_
 a). Sidebar Menu Mode– Here you have 2 different modes:
 * Left– The logo, menu items and the header block 1 are all positioned to the left.
 * Right–  The logo, menu items and the header block 1 are all positioned to the right.
+
 b). Header Block 1– Here you have 3 different options:
 * Blank– Leave a blank space
 * Module Position– Publish a module whose position you can choose from the dropdown Block Position 1

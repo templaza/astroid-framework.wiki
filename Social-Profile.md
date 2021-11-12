@@ -2,9 +2,9 @@ This section allows you to display your social profiles on your site.
 
 In this section we have:
 
-* Module Position: Select a suitable module position where you want to display this feature.
-* Feature Load Position: If there are other module(s) published to this module position, you can select whether the content of this feature should be displayed below the or after the module(s) published to this position.
-* Style: Choose the style how you want to show Social profile on your site, the default value is Inherit color and the other are its Brand color(that is companies social icon color).
+* **Module Position**: Select a suitable module position where you want to display this feature.
+* **Feature Load Position:** If there are other module(s) published to this module position, you can select whether the content of this feature should be displayed below the or after the module(s) published to this position.
+* **Style**: Choose the style how you want to show your Social profile on your site, the default value is Inherit color and the other are its Brand color(that is companies social icon color).
 
 ``The brand colors will take those companies' relative color scheme.``
 

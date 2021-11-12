@@ -27,6 +27,7 @@ After you enable Banner from the menu settings then you have the following optio
 ![](https://i.imgur.com/sh8004R.png)
 
 > NOTE:- To change the font size of the Banner Title, you can select a different html tag where H1 will give you a much higher font size compared to H6 or paragraph. You may also use the CSS below to customize the text size of the banner title, just add this code in your custom.css file.
+
 `.astroid-banner .astroid-banner-inner .astroid-banner-title {`
 `font-size: 60px;`
 `}`

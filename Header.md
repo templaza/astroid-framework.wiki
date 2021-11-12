@@ -1,8 +1,7 @@
 # Header
 Choose whether you want to display the header or not. If enabled then you have the following options:
 
-![](https://imgur.com/hJWoDB7)
-https://imgur.com/hJWoDB7
+![](https://i.imgur.com/hJWoDB7.png)
 
 1. Module Position: Provide the position where you want to display the header at frontend.
 2. Header Mode: Provide the position where you want to display the header at frontend.
@@ -22,8 +21,7 @@ b). Header Block 1– Choose what you want to display in the header blocks from 
 
 If you choose Stacked Menu Mode then you have the following options:
 
-Stacked Header Mode
-
+![](https://i.imgur.com/fOrPYPx.png)
 a). Stacked Menu Mode– Here you have 3 different modes:
 * Stacked Center– The logo, menu items, and the header block are all aligned together vertically one on top of the other. You can again choose the content for the header block in the next option:
 * Stacked Separated– Here the logo and two header blocks are in the center.

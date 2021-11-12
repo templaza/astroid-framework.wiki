@@ -1,0 +1,62 @@
+# Copyright
+Copyright is a small section that is displayed at the bottom of each page. You can easily Enable or Disable the bar from the backend, after enabling this section you are open to editing the content of the copyright information bar for your site.
+
+1. Branding
+Enable/Disable whether you want to display the copyright bar in the footer or not.
+2. Custom HTML
+Here you can enter the text that is displayed in the copyright bar using HTML tags.
+3. Module Position
+Select a suitable module position where you want to display the copyright bar.
+4. Feature Load Position
+In case there are other modules published at the same position, then choose where you want to load the bar Before Module or After Module.
+
+> Tip: Use {year} to get auto-updated year and {sitename} for auto get sitename.
+
+# Contact Information
+
+You can display your company’s Phone Number, Address, Email Address and other such contact information fields on your website to provide support to its visitors/users. These fields can also be customized as per your choice like at which position will they be shown on the website.
+
+You can modify this contact information field using the following options:
+
+**1. Contact Details**
+Enable/Disable whether you want to show the contact information on your site or not.
+**2. Module Position**
+Select a suitable module position where you want to display this feature.
+**3. Featured Load position**
+In case there are other modules published at the same position, then choose where you want to load the details Before Module or After Module.
+**4. Phone Number**
+Write the contact number of either your company or the concerned person to be contacted for any support. You can leave it blank if not required.
+**5. Mobile Number**
+Write the mobile number of the concerned person to be contacted for any support. You can leave it blank if not required.
+**6. Email**
+Add the email address of your company to be contacted for any support. You can leave it blank if not required.
+**7. Open Hours**
+Add your office timings on the website. You can leave it blank if not required.
+**8. Address**
+Add the office address on your website. You can leave it blank if not required.
+**9. Display**
+Here you can choose if you want to display the contact information only as Text or include Icons.
+**10. Icon Color**
+Here you can choose the color of the contact information icons.
+
+# Coming Soon
+
+You can customize the maintenance mode page of your website when it’s under construction/maintenance.
+
+On enabling the Development mode it will your website to offline mode and a static Coming Soon page will be displayed. You will also be open to options for customizing your Coming Soon page those include:
+
+**1. Logo**
+Here you can select a logo that will be displayed on the coming soon page, the default template logo is displayed if not selected.
+**2. Countdown Date**
+You can set a date for the countdown when your site will be going live.
+**3. Social Icons**
+You can enable/disable whether you want to show the social icons or not. These icons are configured in Social Section.
+**4. Content**
+Enter the description for your website’s coming soon page.
+**5. Background Type**
+You can choose the background of the page from the given options: Color, Image or Video and if you do not want anything to be displayed select None.
+
+* **None:** If you don’t want any type of background on your background page then you can leave this option to it’s default set value None
+* **Color:** If you want to have background color on your coming soon page then you can set select color as the value and select your preferred color from this option and customize the styling options accordingly.
+* **Image:** If you want to have a background Image on your coming soon page then you can select image as the value and select your preferred color from this option and customize the styling options accordingly.
+* ** Video:** If you want to have background Video on your coming soon page then you can set select video as the value and select your preferred video from this option.

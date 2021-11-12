@@ -144,3 +144,12 @@ Off-Canvas menu- Choose whether you want to display the off-canvas menu or not. 
 1. **Animation**: You can also customize the animation of your dropdown menus, you can set it to None, Slide or Fade.
 2. **Animation Speed**: Depending upon the animation you choose from the Animation option you can also set its speed. The value is set in milliseconds and its maximum value can be up to 4000ms.
 3. **Easing**: This functions specifies the speed at which an animation progresses at different points within the animation. You can choose the type of easing from the various options provided: linear, swing, EaseInQuad, EaseOutQuad, EaseInOutQuad, EaseInCubic, EaseOutCubic, EaseInOutCubic, EaseInQuart, EaseInQuart, EaseInQuart, EaseInQuint, EaseOutQuint, EaseInOutQuint, EaseInSine, EaseOutSine, EaseInOutSine, EaseInExpo, EaseOutExpo, EaseInOutExpo, EaseInCirc, EaseOutCirc, EaseInOutCirc, EaseInElastic, EaseOutElastic, EaseInOutElastic, EaseInBack, EaseOutBack, EaseInOutBack, EaseInBounce, EaseOutBounce and EaseInOutBounce.
+
+# How to customize the Offcanvas icons in Astroid
+Again a highly requested option in Astroid was to customize the Offcanvas hamburger icon. It’s finally done now!
+
+Yes, you now have the ability to customize that off-canvas icon using these simple overridable steps:-
+
+Copy the files from this folder(JOOMLA_ROOT/libraries/astroid/framework/frontend/offcanvas) to this folder(JOOMLA_ROOT/templates/YOUR_TEMPLATE/html/frontend/offcanvas).
+Make the changes in the copied files.
+And it’s done, the changes made in those files with be reflected on your frontend just make sure to clear the cache as well.

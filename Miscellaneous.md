@@ -18,9 +18,9 @@ You can display your company’s Phone Number, Address, Email Address and other 
 
 You can modify this contact information field using the following options:
 
-**1. Contact Details**
+1. Contact Details
 Enable/Disable whether you want to show the contact information on your site or not.
-**2. Module Position**
+2. Module Position
 Select a suitable module position where you want to display this feature.
 **3. Featured Load position**
 In case there are other modules published at the same position, then choose where you want to load the details Before Module or After Module.

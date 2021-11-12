@@ -25,6 +25,7 @@ Once enabled you can create the Mega menu by adding rows and choosing its column
 ![](https://i.imgur.com/IAq0ZCb.png)
 
 After adding the row, you can then easily add its content.
+
 ![](https://i.imgur.com/7aDkEIH.png)
 
 The content can be:
@@ -32,14 +33,18 @@ The content can be:
 > Sub menu items of the Menu you are editing.
 
 2. Enable or Disable Icon only if you’d like the Menu item to display only as Icon, Your menu item would look something like this (home icon on the left)
+
 ![](https://i.imgur.com/Q0b1PDV.png)
 
 3. Add a subtitle for your menu item. Your menu item would look something like this
+
 ![](https://i.imgur.com/GzvbHom.png)
+
 4. Choose an icon for the menu item from the given list of font-awesome Icons available in Astroid. By default, the icons appear to the left of menu item text.
 5. Add a custom class for providing custom styling to the menu item.
 6. Choose the width of the Mega menu dropdown for your menu item.
 7. Choose the alignment for the opening & closing of the dropdown (left, center or right). You can select Container to make it the full width of your container and Full to have it edge to edge.
 8. Enable an additional Badge on your Menu item, you can see the Hot badge in the following picture. You have the ability to configure the text, text color and background color of the badge
+
 ![](https://i.imgur.com/mV34EGo.png)
 

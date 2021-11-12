@@ -26,22 +26,16 @@ Now you can set a different color scheme for the Mobile Menu on your site.
 
 1. Background Color
 Set the default Background color for the Mobile Menu.
-
 2. Text Color
 Set the default Background color for the Mobile Menu.
-
 3. Link Color
 Set the color of the links in the Mobile Menu items and its sub-menu items.
-
 4. Active Link Color
 Set the color for the active links (links become active once you click on them).
-
 5. Active Background Color
 Set the Background color for the active links.
-
 6. Hamburger Icon Color
 Set the hamburger icon color for the Mobile Menu.
-
 7. Active Hamburger Icon Color
 Set the active hamburger icon color for the Mobile Menu.
 
@@ -53,13 +47,58 @@ Here you can configure color settings for the body.
 
 1. Background Color
 Allows you to set the default Background color for the body for the whole site.
-
 2. Text Color
 Set the Text color of the Body Content.
-
 3. Link Color
 Set the color of the link in the Body Content.
-
 4. Link Hover Color
 Set the color for hovered links; links hover when the mouse moves over it.
+
+# Header Color
+
+![](https://i.imgur.com/gZphWwK.png)
+
+Here you can set the Header color schemes for your site.
+
+1. Background Color
+Allows you to set the default Background color for the Header section for the whole site.
+2. Text Color
+Set the Text color for the Header section.
+3. Logo Text Color
+Set color for your text logo.
+4. Logo Tag Line Color
+Set color for Tag Line in your text logo.
+
+# Sticky Header Color
+
+![](https://i.imgur.com/JTzczVD.png)
+
+Here you can set the Sticky Header color schemes for your site.
+
+1. Background Color
+Allows you to set the default Background color for the Dropdown menu.
+2. Link Color
+Set the color of the link in the dropdown menu for submenu items.
+3. Link Active  Color
+Set the color for the active links; links become active once you click on them.
+4. Link Hover Color
+Set the color for hovered links; links hover when the mouse moves over it.
+
+# Main Menu
+
+![](https://i.imgur.com/iIrYaBR.jpeg)
+
+Here you can set the Main Menu color schemes for your site.
+
+1. Link Color
+Set the link color for the main menu.
+2. Link Active Color
+Set the appearance of a link while it is being activated.
+3. Link Hover Color
+Set the link hover color for the main menu.
+
+# Dropdown Menu Color
+
+![](https://i.imgur.com/AcUkr4d.jpeg)
+
 

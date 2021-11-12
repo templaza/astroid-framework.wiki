@@ -7,7 +7,7 @@ Choose whether you want to display the header or not. If enabled then you have t
 2. Header Mode: Provide the position where you want to display the header at frontend.
 
 If you choose Horizontal Menu Mode then you have the following options:
-
+![](https://i.imgur.com/qDxVtfT.png)
 a). Horizontal Menu Mode – Here you have 3 different modes:
 * Left– The logo and the menu items are positioned to the left and the header block is to the right
 * Center– Here the logo is to the left, menu items in the center and header block is on the right
@@ -42,7 +42,7 @@ d). Header Block 2– Here you have 3 different modes:
  ``Header Blocks 1 and 2 will only work on Desktop, not for tablet and mobile.``
 
 _If you choose the Sidebar Menu mode then you have the following options:_
-
+![](https://i.imgur.com/QCPDscY.png)
 a). Sidebar Menu Mode– Here you have 2 different modes:
 * Left– The logo, menu items and the header block 1 are all positioned to the left.
 * Right–  The logo, menu items and the header block 1 are all positioned to the right.

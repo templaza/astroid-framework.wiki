@@ -129,7 +129,10 @@ Astroid backend has all the other options to style the off-canvas menu module. B
 Off-Canvas menu- Choose whether you want to display the off-canvas menu or not. If yes then the following options will be visible:
 
 **Toggle Visibility**: Choose on which devices will the off-canvas menu be visible that is on All devices, Only on extra small devices, Up to Small devices, Up to medium devices, Up to Large devices or only on extra-large devices. By default, it's set to All devices.
+
 **Panel Width**: Set the size of the off-canvas menu either in px or em or rem.
+
 **Off-Canvas Animation**: Select how you want the off-canvas menu to open that is either Slide on Top, Push or Reveal animations.
+
 **Off-Canvas Direction**: You can choose between Left and Right for the position from where you want to open the Off-Canvas menu.
 ![](https://i.imgur.com/Qzu63G8.png)

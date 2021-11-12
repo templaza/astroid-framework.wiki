@@ -37,3 +37,30 @@ After you enable Banner from the menu settings then you have the following optio
 `.astroid-banner .astroid-banner-inner .astroid-banner-subtitle {`
 `font-size: 20px;`
 `}`
+
+# Open Graph Option
+
+Open Graph is a protocol that helps you manage the content of your website on any social media platform like Facebook. Enabling this will help you improve your SEO,  if not then there is a good chance that unrelated images might appear or the description be inaccurate while sharing your website.
+
+This option appears for any menu type, if you enable it then you have the following options available:
+**OG TITLE**- Enter the title that will appear will sharing the page link.
+**OG DESCRIPTION**- Enter the description that will describe about the page link shared.
+**IMAGE**- Select the image related to the page, that will appear will page sharing.
+
+![](https://i.imgur.com/zG8Exik.png)
+
+> It only works for live sites, to check the open graph content of your page you can use the Facebook Debugger. 
+
+# Blog Options
+
+If your menu type is a Featured Article or Category Blog then you will see the Blog Options tab along with others. These options only work with the list view of the articles on your site, therefore it manages only the following 3 settings:
+
+**ARTICLE TYPE ICON**-  Choose whether you want to Show, Hide or Inherit the visibility of articles type icons from Astroid backend settings.
+**READ TIME**- Choose whether you want to Show, Hide or Inherit the read time of the articles from Astroid backend settings.
+**ARTICLE BADGE**- Choose whether you want to Show, Hide or Inherit the display of articles badge from Astroid backend settings
+
+![](https://i.imgur.com/NW93daK.png)
+
+> If you choose Inherit it means whatever settings is saved in Astroid for these options will work for that menu item.
+
+![](https://i.imgur.com/PghP4mn.png)

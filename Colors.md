@@ -18,3 +18,30 @@ Path: `ASTROID_FOLDER\templates\TEMPLATE_NAME\astroid\presets`
 * After placing the file just refresh the Astroid backend and you will see your new preset along with others.
 * Select your preset & click the Save button, and your preset will be applied on frontend.
 
+# Mobile Menu Colors
+
+![](https://i.imgur.com/iylYnWw.png)
+
+Now you can set a different color scheme for the Mobile Menu on your site.
+
+1. Background Color
+Set the default Background color for the Mobile Menu.
+
+2. Text Color
+Set the default Background color for the Mobile Menu.
+
+3. Link Color
+Set the color of the links in the Mobile Menu items and its sub-menu items.
+
+4. Active Link Color
+Set the color for the active links (links become active once you click on them).
+
+5. Active Background Color
+Set the Background color for the active links.
+
+6. Hamburger Icon Color
+Set the hamburger icon color for the Mobile Menu.
+
+7. Active Hamburger Icon Color
+Set the active hamburger icon color for the Mobile Menu.
+

@@ -137,3 +137,10 @@ Off-Canvas menu- Choose whether you want to display the off-canvas menu or not. 
 **Off-Canvas Direction**: You can choose between Left and Right for the position from where you want to open the Off-Canvas menu.
 
 ![](https://i.imgur.com/Qzu63G8.png)
+
+# Animation
+![](https://i.imgur.com/qV0bt9p.png)
+
+1. **Animation**: You can also customize the animation of your dropdown menus, you can set it to None, Slide or Fade.
+2. **Animation Speed**: Depending upon the animation you choose from the Animation option you can also set its speed. The value is set in milliseconds and its maximum value can be up to 4000ms.
+3. **Easing**: This functions specifies the speed at which an animation progresses at different points within the animation. You can choose the type of easing from the various options provided: linear, swing, EaseInQuad, EaseOutQuad, EaseInOutQuad, EaseInCubic, EaseOutCubic, EaseInOutCubic, EaseInQuart, EaseInQuart, EaseInQuart, EaseInQuint, EaseOutQuint, EaseInOutQuint, EaseInSine, EaseOutSine, EaseInOutSine, EaseInExpo, EaseOutExpo, EaseInOutExpo, EaseInCirc, EaseOutCirc, EaseInOutCirc, EaseInElastic, EaseOutElastic, EaseInOutElastic, EaseInBack, EaseOutBack, EaseInOutBack, EaseInBounce, EaseOutBounce and EaseInOutBounce.

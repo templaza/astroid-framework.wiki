@@ -19,17 +19,16 @@ We have all 20+ types of Predefined Social Profiles and one can also add custom 
 * Pinterest
 * GitHub
 * Spotify
+
 **More…**
+
 **Add Custom Profile:** You can also add a custom social profile if you do not find one from the mentioned. Click on Add Custom Profile, a section will popup where you can add Link, Social Icon class and the icon Color.
 Social Profile
 
 ![](https://i.imgur.com/6IbOFQr.png)
 
-![](https://i.imgur.com/M0gHuJh.mp4)
-
-In order to publish the Social Profiles on more than one place, follow these simple steps:
+In order to publish the Social Profiles in more than one place, follow these simple steps:
 
 1. Under Layout section create multiple module positions where you want to show the social profiles. (e.g. PositionName: astroid-top-social)
-2. Then go to Social Profiles section and set the module position to the one you created. (e.g. PositionName: astroid-top-social)
-3. Also if you want to show the social profiles on header. Just change the module position to the one you created. (e.g. PositionName: astroid-top-social)
-See the video above for a quick walk-through on how to add social profiles.
+2. Then go to the Social Profiles section and set the module position to the one you created. (e.g. PositionName: astroid-top-social)
+3. Also if you want to show the social profiles on the header. Just change the module position to the one you created. (e.g. PositionName: astroid-top-social)

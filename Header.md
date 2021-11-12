@@ -58,3 +58,21 @@ b). Header Block 1– Here you have 3 different options:
 6. End Level: You can even set up to which level you want to show the sub-menu items in mobile view. By default it is set to “ALL” which means all the sub-menu items will be visible.
 7. Dropdown Trigger: Choose the action to view the dropdown menu or the mega menu that is either on Hover or Click.
 8. Dropdown Arrow: Choose whether you want to show the dropdown arrow or not.
+
+# Logo Options
+![](https://i.imgur.com/ihRInAr.png)
+This option will only be visible if you have the Header element enabled. Choose the logotype for your site that is either Text or Image.
+## Logo Text
+If you choose a Text logo then you have the following options:
+* Logo Text: Enter the text for the logo.
+* Tag Line: Enter the tagline text for your text logo.
+* Logo Link: Choose the type of link you wish to add on the logo text either Default or a Custom link.
+
+## Logo Image
+If you choose an Image logo then you have the following options:
+* Default Logo:  Choose the logo image for your site.
+* Mobile Logo: You can also customize the logo of your site in mobile view by choosing a different logo image here.
+* Logo Link: Choose the type of link you wish to add on the logo text either Default or a Custom link.
+* Default Logo:  Choose the logo image for your site.
+* Mobile Logo: You can also customize the logo of your site in mobile view by choosing a different logo image here.
+* Logo Link: Choose the type of link you wish to add on the logo text either Default or a Custom link.

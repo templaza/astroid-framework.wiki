@@ -101,4 +101,40 @@ Set the link hover color for the main menu.
 
 ![](https://i.imgur.com/AcUkr4d.jpeg)
 
+Here you can set the Dropdown color schemes for your site.
+
+1. Background Color
+Allows you to set the default Background color for the Dropdown menu.
+2. Link Color
+Set the color of the link in the dropdown menu for submenu items.
+3. Hover Link Color
+Set the color for hovered links; links hover when the mouse moves over it.
+4. Hover Background Color
+Set the Background color for the hovered links.
+5. Active Link Color
+Set the color for the active links; links become active once you click on them.
+6. Active Background Color
+Set the Background color for the active links.
+
+# Off-Canvas Colors
+
+![](https://i.imgur.com/sjvmQXE.png)
+
+Here you can set the Off-Canvas color schemes for your site.
+
+1. Background Color
+Set the default Background color for the Off-Canvas Menu.
+2. Text Color
+Set the default Background color for the Off-Canvas Menu.
+3. Link Color
+Set the color of the link in the Off-Canvas menu for menu and Sub-menu items.
+4. Active Link Color
+Set the color for the active links (links become active once you click on them).
+5. Active Background Color
+Set the Background color for the active links.
+6. Hamburger Icon Color
+Set the hamburger icon color for the offcanvas/mobile menu.
+7. Active Hamburger Icon Color
+Set the active hamburger icon color for the offcanvas/mobile menu.
+
 

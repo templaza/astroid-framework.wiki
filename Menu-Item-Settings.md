@@ -96,8 +96,8 @@ Any article can be converted to the following 5 types other than just being a Re
 
 Article badge signifies the popularity of the article among others. This option appears just below the article type icon configuration. We also have a list of some of the common article badges used like Editor’s Choice, Best Seller, Trending, Hot, Best Price and Custom. If you choose Custom type badge then you have the following options available:
 
-**Badge Label**- Add a label name of your choice.
-**Badge BG Color**- Set the background color of the badge.
-**Badge Text Color**- Set the color of badge text.
+* **Badge Label**- Add a label name of your choice.
+* **Badge BG Color**- Set the background color of the badge.
+* **Badge Text Color**- Set the color of badge text.
 
 ![](https://i.imgur.com/0VBAXwM.png)

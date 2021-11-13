@@ -83,7 +83,7 @@ You can choose the background of the page from the given options: Color, Image o
 
 ![](https://i.imgur.com/0KsCzAf.png)
 
-** Image**: If you want to have a background Image on your coming soon page then you can select image as the value and select your preferred color from this option and customize the styling options accordingly.
+* **Image**: If you want to have a background Image on your coming soon page then you can select image as the value and select your preferred color from this option and customize the styling options accordingly.
 
 ![](https://i.imgur.com/pHSnYOc.png)
 
@@ -96,6 +96,8 @@ You can choose the background of the page from the given options: Color, Image o
 ![](https://i.imgur.com/vgMyagZ.jpeg)
 
 # Favicon
+
+![](https://i.imgur.com/WEr1Eb8.png)
 
 This feature allows you to add an icon along with your browser URL link. It is also known as a shortcut icon, website icon, tab icon, URL icon or bookmark icon. You can easily select the icon from your media gallery that will become the favicon for your site.
 
@@ -129,3 +131,26 @@ In Astroid you can find the Lazy Load option under the Miscellaneous tab, just e
 
 ![](https://i.imgur.com/qe5uMaJ.png)
 
+# How to use Minify JS/CSS/HTML
+
+Along with other super cool features Astroid v2.4 now includes Minification of JS/CSS enabling which you can combine all the JS & CSS files of your website together and make the website loading smoother and faster.
+
+![](https://i.imgur.com/bBL68q4.png)
+
+Not just JS & CSS minification you can also minify the HTML files on 2 different levels, which determines where all links to the files are stored.
+
+1. Minify CSS- Enabling this will combine all the CSS files of your website and load it as combined static content.
+2. Minify JS- Enabling this will combine all the JS files of the website and load it as combined content. You also have the option to write which all js files you wish to exclude in the minification each entered on a new line for eg: .
+3. Minify HTML- Enabling this will determine the level of minification whether Basic (reducing all the whitespaces and line ends to one) or Advanced (reducing all the whitespaces, line ends, comments and undisplayed elements).
+
+# How to create a 404 Error Page with Astroid?
+
+Creating a 404 page in Astroid is as easy as it seems to be. All you need to do is follow the below-mentioned steps and you are good to go. This page lets your visitor know the correct way out when they reach a wrong page that either doesn’t exist or has been deleted.
+
+Now to create the page, follow these steps:-
+
+* Create a new Joomla menu of type URL
+* Add a URL that doesn’t exist.
+* Save & close the settings and it’s done.
+
+To style the page, go to Astroid Template Options > Miscellaneous > 404  Error.

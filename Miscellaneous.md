@@ -69,10 +69,10 @@ You can choose the background of the page from the given options: Color, Image o
 Enter the content that will be displayed on the error page. It has to be within the HTML tags.
 You can also see what the actual error is by using the already created error code, also the exact error message can be displayed in a similar way using the error message code provided.
 
-2. **Call To Action: **
+2. **Call To Action:**
 This button will be displayed on the error page that will help the user redirect to another working page on the website.
 
-3. **Background Type: **
+3. **Background Type:**
 You can choose the background of the page from the given options: Color, Image or Video and if you do not want anything to be displayed select None.
 
 * **None**: If you don’t want any type of background on your background page then you can leave this option to it’s default set value None
@@ -83,7 +83,7 @@ You can choose the background of the page from the given options: Color, Image o
 
 ![](https://i.imgur.com/0KsCzAf.png)
 
-*** Image**: If you want to have a background Image on your coming soon page then you can select image as the value and select your preferred color from this option and customize the styling options accordingly.
+** Image**: If you want to have a background Image on your coming soon page then you can select image as the value and select your preferred color from this option and customize the styling options accordingly.
 
 ![](https://i.imgur.com/pHSnYOc.png)
 
@@ -107,3 +107,21 @@ If astroid Minification (JS and CSS) feature is breaking your site, please disab
 Minification of JS is a highly complex task and we have tried out best to make sure it works in most (if not all) cases. It still however is an experimental feature and something we hope will improve in future versions of astroid.
 
 We request you to post on our forum (https://www.joomdev.com/forum) with details about the code that’s breaking after minification is enabled and any particular extensions/code that may be impacted. We’ll try to apply a fix and rectify in the future versions of Astroid.
+
+# How to configure Lazy Load Images
+Astroid v2.4 now introduces Lazy Loading for Images placed anywhere throughout the website be it any component, page or section anywhere. Its main purpose is to load the images as soon as you scroll down along the page, because downloading media takes more time than the content on a page thus improving user experience.
+
+In Astroid you can find the Lazy Load option under the Miscellaneous tab, just enable it to start lazy loading of the images throughout the website. But you can also make some specific selections as per the requirements:
+
+1. **Selected Images**: Add the image names that you wish to include or exclude throughout the website in lazy load. You can add any image format name be it svg, png, jpg or jpeg, each name be separated by the enter button.
+
+![](https://i.imgur.com/hnQSAdG.png)
+
+2. **Selected Components**: Add the component name whose images you want to include/exclude in lazy load like com_content, com_jdbuilder or com_easyblog and similarly others, wherein each name be entered on the next line.
+
+![](https://i.imgur.com/J0hvfrZ.png)
+
+3. **Selected URLs**- Here you can add the complete site url specifically whose images you want to include/exclude from lazy load, each be entered in a new line.
+
+![](https://i.imgur.com/l4cxqcR.png)
+

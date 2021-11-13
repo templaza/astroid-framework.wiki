@@ -18,25 +18,24 @@ You can display your company’s Phone Number, Address, Email Address and other 
 
 You can modify this contact information field using the following options:
 
-1. Contact Details
+* Contact Details
 Enable/Disable whether you want to show the contact information on your site or not.
-2. Module Position
+* Module Position
 Select a suitable module position where you want to display this feature.
-**3. Featured Load position**
+* Featured Load position
 In case there are other modules published at the same position, then choose where you want to load the details Before Module or After Module.
-**4. Phone Number**
+* Phone Number
 Write the contact number of either your company or the concerned person to be contacted for any support. You can leave it blank if not required.
-**5. Mobile Number**
+* Mobile Number
 Write the mobile number of the concerned person to be contacted for any support. You can leave it blank if not required.
-**6. Email**
-Add the email address of your company to be contacted for any support. You can leave it blank if not required.
-**7. Open Hours**
+* EmailAdd the email address of your company to be contacted for any support. You can leave it blank if not required.
+* Open Hours
 Add your office timings on the website. You can leave it blank if not required.
-**8. Address**
+* Address
 Add the office address on your website. You can leave it blank if not required.
-**9. Display**
+* Display
 Here you can choose if you want to display the contact information only as Text or include Icons.
-**10. Icon Color**
+* Icon Color
 Here you can choose the color of the contact information icons.
 
 # Coming Soon

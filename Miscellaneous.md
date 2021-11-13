@@ -56,7 +56,41 @@ Enter the description for your website’s coming soon page.
 5. **Background Type**:
 You can choose the background of the page from the given options: Color, Image or Video and if you do not want anything to be displayed select None.
 
-* **None:** If you don’t want any type of background on your background page then you can leave this option to it’s default set value None
+* **None:** If you don’t want any type of background on your background page then you can leave this option to its default set value None
 * **Color:** If you want to have background color on your coming soon page then you can set select color as the value and select your preferred color from this option and customize the styling options accordingly.
 * **Image:** If you want to have a background Image on your coming soon page then you can select an image as the value and select your preferred color from this option and customize the styling options accordingly.
 * **Video:** If you want to have background Video on your coming soon page then you can set select video as the value and select your preferred video from this option.
+
+# Error Page
+
+![](https://i.imgur.com/scdZEiC.jpeg)
+
+1. **404 Page Content:**
+Enter the content that will be displayed on the error page. It has to be within the HTML tags.
+You can also see what the actual error is by using the already created error code, also the exact error message can be displayed in a similar way using the error message code provided.
+
+2. **Call To Action: **
+This button will be displayed on the error page that will help the user redirect to another working page on the website.
+
+3. **Background Type: **
+You can choose the background of the page from the given options: Color, Image or Video and if you do not want anything to be displayed select None.
+
+* **None**: If you don’t want any type of background on your background page then you can leave this option to it’s default set value None
+
+![](https://i.imgur.com/oaq3zoA.png)
+
+* **Color**: If you want to have background color on your coming soon page then you can set select color as the value and select your preferred color from this option and customize the styling options accordingly.
+
+![](https://i.imgur.com/0KsCzAf.png)
+
+*** Image**: If you want to have a background Image on your coming soon page then you can select image as the value and select your preferred color from this option and customize the styling options accordingly.
+
+![](https://i.imgur.com/pHSnYOc.png)
+
+* **Video**: If you want to have background Video on your coming soon page then you can set select video as the value and select your preferred video from this option.
+
+![](https://i.imgur.com/3O6zzBH.png)
+
+> Tip: By Using shortcode for {loadposition xxx} and {loadmoduleid xxx} you can easily publish a module on this page.
+
+![](https://i.imgur.com/vgMyagZ.jpeg)

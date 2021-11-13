@@ -108,8 +108,6 @@ If astroid Minification (JS and CSS) feature is breaking your site, please disab
 
 Minification of JS is a highly complex task and we have tried out best to make sure it works in most (if not all) cases. It still however is an experimental feature and something we hope will improve in future versions of astroid.
 
-We request you to post on our forum (https://www.joomdev.com/forum) with details about the code that’s breaking after minification is enabled and any particular extensions/code that may be impacted. We’ll try to apply a fix and rectify in the future versions of Astroid.
-
 # How to configure Lazy Load Images
 Astroid v2.4 now introduces Lazy Loading for Images placed anywhere throughout the website be it any component, page or section anywhere. Its main purpose is to load the images as soon as you scroll down along the page, because downloading media takes more time than the content on a page thus improving user experience.
 

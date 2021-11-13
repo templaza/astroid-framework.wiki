@@ -5,20 +5,20 @@ Also now you can set the typography for devices.
 
 ![](https://i.imgur.com/zPPeBJu.png)
 
-1. Font Family
+1. Font Family:
 Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website.
 We now have the Default font option wherein it will either show Bootstrap’s default font family or if you have added any other font in the custom css/scss files.
-2. Alt Font Family
+2. Alt Font Family:
 If the browser does not support the first font family, it tries the Alternate font family.
-3. Font Weight
+3. Font Weight:
 Select the font-weight from the list, it will define how bold your text is.
-4. Font Size
+4. Font Size:
 Set the font size you need to use in the text element.
-5. Letter Spacing
+5. Letter Spacing:
 Set the needed distance between letters.
-6. Line Height
+6. Line Height:
 line-height property specifies the height of a line.
-7. Text Transform
+7. Text Transform:
 Set the font transformation, if needed (uppercase, capitalize and lowercase).
 
 # Menu Typography
@@ -29,19 +29,19 @@ Not only that set the typography for devices also.
 
 ![](https://i.imgur.com/ZDrdhSc.png)
 
-1. Font Family
+1. Font Family:
 Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
-2. Alt Font Family
+2. Alt Font Family:
 If the browser does not support the first font family, it tries the Alternate font family.
-3. Font Weight
+3. Font Weight:
 Select the font-weight from the list, it will define how bold your text is.
-4. Font Size
+4. Font Size:
 Set the font size you need to use in the text element.
-5. Letter Spacing
+5. Letter Spacing:
 Set the needed distance between letters.
-6. Line Height
+6. Line Height:
 line-height property specifies the height of a line.
-7. Text Transform
+7. Text Transform:
 Set the font transformation, if needed (uppercase, capitalize and lowercase).
 
 # H1-H6 Typography
@@ -56,22 +56,22 @@ Here we can set different typography for different heading types from H1 to H6 a
 **H1-H6 Typography**
 This section controls the typography for all H1-H6 headings.
 
-1. Font Family
+1. Font Family:
 Select the font family from the drop-down list. Here you can select the System Font or the Google font to the
 whole Body of your website
-2. Alt Font Family
+2. Alt Font Family:
 If the browser does not support the first font family, it tries the Alternate font family.
-3. Font Weight
+3. Font Weight:
 Select the font-weight from the list, it will define how bold your text is.
-4. Font Size
+4. Font Size:
 Set the font size you need to use in the text element.
-5. Letter Spacing
+5. Letter Spacing:
 Set the needed distance between letters.
-6. Line Height
+6. Line Height:
 line-height property specifies the height of a line.
-7. Font Color
+7. Font Color:
 Set the font color of that particular heading tag.
-8. Text Transform
+8. Text Transform:
 Set the font transformation, if needed (uppercase, capitalize and lowercase).
 
 # Drop Down Menu Typography
@@ -81,19 +81,19 @@ Not only that set the typography for devices also.
 
 ![](https://i.imgur.com/nzrFrR0.png)
 
-1. Font Family
+1. Font Family:
 Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
-2. Alt Font Family
+2. Alt Font Family:
 If the browser does not support the first font family, it tries the Alternate font family.
-3. Font Weight
+3. Font Weight:
 Select the font-weight from the list, it will define how bold your text is.
-4. Font Size
+4. Font Size:
 Set the font size you need to use in the text element.
-5. Letter Spacing
+5. Letter Spacing:
 Set the needed distance between letters.
-6. Line Height
+6. Line Height:
 line-height property specifies the height of a line.
-7. Text Transform
+7. Text Transform:
 Set the font transformation, if needed (uppercase, capitalize and lowercase).
 
 # Custom Typography
@@ -104,22 +104,22 @@ It has 2 main options either Inherit, meaning it will take the property of the b
 
 ![](https://i.imgur.com/FAef9oW.png)
 
-1. CSS Selector
+1. CSS Selector:
 Write the name of the selector whose property you want to customize.
-2. Font Family
+2. Font Family:
 Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
-3. Alt Font Family
+3. Alt Font Family:
 If the browser does not support the first font family, it tries the Alternate font family.
-4. Font Weight
+4. Font Weight:
 Select the font-weight from the list, it will define how bold your text is.
-5. Font Size
+5. Font Size:
 Set the font size you need to use in the text element.
-6. Letter Spacing
+6. Letter Spacing:
 Set the needed distance between letters.
-7. Line Height
+7. Line Height:
 line-height property specifies the height of a line.
-8. Font Color
+8. Font Color:
 Add a different text color using the color picker.
-9. Text Transform
+9. Text Transform:
 Set the font transformation, if needed (uppercase, capitalize and lowercase).
 

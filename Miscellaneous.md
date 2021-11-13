@@ -125,3 +125,7 @@ In Astroid you can find the Lazy Load option under the Miscellaneous tab, just e
 
 ![](https://i.imgur.com/l4cxqcR.png)
 
+4. **Selected Classes** Write the class name whose images you specifically want to include/exclude from lazy load here like class =”jdb-layout-1 jdbuilder” and others like so.
+
+![](https://i.imgur.com/qe5uMaJ.png)
+

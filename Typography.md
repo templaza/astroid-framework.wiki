@@ -1,8 +1,9 @@
 # Body Typography
 
 It allows you to adjust typography settings for the Body on the site. If default selected then properties will inherit from CSS code.
-
 Also now you can set the typography for devices.
+
+![](https://i.imgur.com/zPPeBJu.png)
 
 1. Font Family
 Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website.
@@ -26,6 +27,8 @@ This section allows adjusting typography settings for the Menu. If inherit selec
 
 Not only that set the typography for devices also.
 
+![](https://i.imgur.com/ZDrdhSc.png)
+
 1. Font Family
 Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
 2. Alt Font Family
@@ -48,7 +51,9 @@ easily customize typography for all body text and the Responsive Headings, that 
 
 Here we can set different typography for different heading types from H1 to H6 along with their responsiveness.
 
-H1-H6 Typography
+![](https://i.imgur.com/J3EExN7.png)
+
+**H1-H6 Typography**
 This section controls the typography for all H1-H6 headings.
 
 1. Font Family
@@ -74,6 +79,8 @@ Set the font transformation, if needed (uppercase, capitalize and lowercase).
 This section allows adjusting typography settings for the Submenu. If Inherit selected then the property will inherit its value from body typography properties.
 Not only that set the typography for devices also.
 
+![](https://i.imgur.com/nzrFrR0.png)
+
 1. Font Family
 Select the font family from the drop-down list. Here you can select the System Font or the Google font to the whole Body of your website
 2. Alt Font Family
@@ -94,6 +101,8 @@ Set the font transformation, if needed (uppercase, capitalize and lowercase).
 With the latest development in Astroid we have now introduced Custom Typography where you can easily customize certain headings with a typography style different than others on your site using CSS selectors.
 
 It has 2 main options either Inherit, meaning it will take the property of the body typography settings or Custom that has the following list of options, customizable for devices :
+
+![](https://i.imgur.com/FAef9oW.png)
 
 1. CSS Selector
 Write the name of the selector whose property you want to customize.

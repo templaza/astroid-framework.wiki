@@ -18,25 +18,25 @@ You can display your company’s Phone Number, Address, Email Address and other 
 
 You can modify this contact information field using the following options:
 
-*** Contact Details:**
+*Contact Details:
 Enable/Disable whether you want to show the contact information on your site or not.
-*** Module Position:**
+*Module Position:
 Select a suitable module position where you want to display this feature.
-*** Featured Load position:**
+*Featured Load position:
 In case there are other modules published at the same position, then choose where you want to load the details Before Module or After Module.
-*** Phone Number:**
+*Phone Number:
 Write the contact number of either your company or the concerned person to be contacted for any support. You can leave it blank if not required.
-*** Mobile Number:**
+*Mobile Number:
 Write the mobile number of the concerned person to be contacted for any support. You can leave it blank if not required.
-*** Email: **
+*Email:
 Add the email address of your company to be contacted for any support. You can leave it blank if not required.
-*** Open Hours:**
+*Open Hours:
 Add your office timings on the website. You can leave it blank if not required.
-*** Address:**
+*Address:
 Add the office address on your website. You can leave it blank if not required.
-*** Display:**
+*Display:
 Here you can choose if you want to display the contact information only as Text or include Icons.
-*** Icon Color:**
+*Icon Color:
 Here you can choose the color of the contact information icons.
 
 # Coming Soon
@@ -45,15 +45,15 @@ You can customize the maintenance mode page of your website when it’s under co
 
 On enabling the Development mode it will your website to offline mode and a static Coming Soon page will be displayed. You will also be open to options for customizing your Coming Soon page those include:
 
-**1. Logo**
+1. Logo:
 Here you can select a logo that will be displayed on the coming soon page, the default template logo is displayed if not selected.
-**2. Countdown Date**
+2. Countdown Date
 You can set a date for the countdown when your site will be going live.
-**3. Social Icons**
+3. Social Icons
 You can enable/disable whether you want to show the social icons or not. These icons are configured in Social Section.
-**4. Content**
+4. Content:
 Enter the description for your website’s coming soon page.
-**5. Background Type**
+5. Background Type:
 You can choose the background of the page from the given options: Color, Image or Video and if you do not want anything to be displayed select None.
 
 * **None:** If you don’t want any type of background on your background page then you can leave this option to it’s default set value None

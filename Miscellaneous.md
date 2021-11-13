@@ -1,13 +1,13 @@
 # Copyright
 Copyright is a small section that is displayed at the bottom of each page. You can easily Enable or Disable the bar from the backend, after enabling this section you are open to editing the content of the copyright information bar for your site.
 
-1. Branding
+1. **Branding**
 Enable/Disable whether you want to display the copyright bar in the footer or not.
-2. Custom HTML
+2. **Custom HTML**
 Here you can enter the text that is displayed in the copyright bar using HTML tags.
-3. Module Position
+3. **Module Position**
 Select a suitable module position where you want to display the copyright bar.
-4. Feature Load Position
+4. **Feature Load Position**
 In case there are other modules published at the same position, then choose where you want to load the bar Before Module or After Module.
 
 > Tip: Use {year} to get auto-updated year and {sitename} for auto get sitename.
@@ -18,24 +18,25 @@ You can display your company’s Phone Number, Address, Email Address and other 
 
 You can modify this contact information field using the following options:
 
-* Contact Details
+*** Contact Details:**
 Enable/Disable whether you want to show the contact information on your site or not.
-* Module Position
+*** Module Position:**
 Select a suitable module position where you want to display this feature.
-* Featured Load position
+*** Featured Load position:**
 In case there are other modules published at the same position, then choose where you want to load the details Before Module or After Module.
-* Phone Number
+*** Phone Number:**
 Write the contact number of either your company or the concerned person to be contacted for any support. You can leave it blank if not required.
-* Mobile Number
+*** Mobile Number:**
 Write the mobile number of the concerned person to be contacted for any support. You can leave it blank if not required.
-* EmailAdd the email address of your company to be contacted for any support. You can leave it blank if not required.
-* Open Hours
+*** Email: **
+Add the email address of your company to be contacted for any support. You can leave it blank if not required.
+*** Open Hours:**
 Add your office timings on the website. You can leave it blank if not required.
-* Address
+*** Address:**
 Add the office address on your website. You can leave it blank if not required.
-* Display
+*** Display:**
 Here you can choose if you want to display the contact information only as Text or include Icons.
-* Icon Color
+*** Icon Color:**
 Here you can choose the color of the contact information icons.
 
 # Coming Soon
@@ -57,5 +58,5 @@ You can choose the background of the page from the given options: Color, Image o
 
 * **None:** If you don’t want any type of background on your background page then you can leave this option to it’s default set value None
 * **Color:** If you want to have background color on your coming soon page then you can set select color as the value and select your preferred color from this option and customize the styling options accordingly.
-* **Image:** If you want to have a background Image on your coming soon page then you can select image as the value and select your preferred color from this option and customize the styling options accordingly.
+* **Image:** If you want to have a background Image on your coming soon page then you can select an image as the value and select your preferred color from this option and customize the styling options accordingly.
 * ** Video:** If you want to have background Video on your coming soon page then you can set select video as the value and select your preferred video from this option.

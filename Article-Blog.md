@@ -59,3 +59,45 @@ AddThis provides an HTML and Javascript code that displays sharing tools on your
 * Get the property ID from the Property Settings page from the lower part of the left sidebar.
 * Paste in the property ID in the ShareThis field
 
+![](https://i.imgur.com/N6gFM9D.jpeg)
+
+7. Open Graph
+Open Graph allows you to identify which elements of your page you want to show when someone share’s your page. Here you don’t need to mess with scripts or tags. Simply add your Facebook App ID and Twitter Username. You can even set different OG Title, OG descriptions and OG Image for each article.
+
+![](https://i.imgur.com/uFrdB6E.jpeg)
+
+8. Comments
+This option allows a comment system on each article post so that users will be able to leave comments under their own names. Choose between the platforms Facebook, Disqus, HyperComments or IntenseDebate.
+
+# How to manage the Blog Options for Single Article view
+
+In Astroid v2.4.0 we have updated the Blog Options for the articles depending upon their views. This document describes the working of the different options in Single Article view only.
+
+Firstly we need to know that every article has its own Blog Options that let you manage the settings of the article on your site uniquely, this comes as the top priority setting.
+
+![](https://i.imgur.com/bs9yGY9.png)
+
+Next in line is Category level Single Blog Options. When there are different categories for different set of articles then managing every article with similar settings would be difficult therefore we have the blog options at the category level.
+
+![](https://i.imgur.com/reIUddT.png)
+
+After this comes the final level in the Astroid backend that is the Single Article Options, which will manage each of the articles single view settings irrespective of their categories. That also includes some more configuration options like Article Rating and Open Graph to name a few.
+
+![](https://i.imgur.com/HMpOMxD.png)
+
+The options at both articles & category levels are same as the ones in the Astroid backend settings in order to inherit its properties. The options listed are as follows:
+
+* AUTHOR INFO- Choose whether you want to show or hide the info about the article’s author below the content or not. If not then choose inherit.
+* RELATED ARTICLES- Choose whether you want to show or hide the articles related to the parent article or not. If show, then you have to set the following options:-
+* ARTICLE COUNT- Choose the number of related articles, either Inherit meaning the count set for that category of articles or the number listed in Astroid settings, or Custom means to add a number only for the specific article.
+* RELATED ARTICLE TYPE ICON- Choose whether you want to show or hide the post type icon on the related articles, or inherit its value from Astroid settings.
+* RELATED ARTICLE BADGE- Choose whether you want to show or hide the article’s badge on the related articles, or inherit its value from Astroid settings.
+
+![](https://i.imgur.com/8fYrWJ7.png)
+
+* READ TIME- Set whether you want to show the read time or hide it from a single article view. This does not affect the article’s read time in List view.
+* SOCIAL SHARE- Configure the social share for every article from the Astroid settings, but here you can choose to Hide it for that specific article.
+* COMMENTS- Configure the comment section for each article from the Astroid settings, but here you can choose to Hide it for that specific article.
+
+
+

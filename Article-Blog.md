@@ -137,3 +137,34 @@ If you choose Custom type badge then you have the following options available:
 * Badge Text Color- Set the color of badge text.
 
 ![](https://i.imgur.com/SVxjcqe.png)
+
+# How to configure the Open Graph for an Article
+Open Graph is a protocol that helps you manage the content of your website or an article in this case on any social media platform like Facebook. Enabling this will help you improve the SEO,  if not then there is a good chance that unrelated images might appear or the description be inaccurate while sharing the articles.
+
+Every article can have its own open graph settings, that has the following options:
+
+* **OG TITLE**- Enter the title that will appear while sharing the article link.
+* **OG DESCRIPTION**- Enter the description that will describe the article shared.
+* **IMAGE**- Select the image related to the article, that will appear will article sharing.
+
+![](https://i.imgur.com/6Hr1OeR.png)
+
+To get this into working you need to enable Open Graph from the Astroid Backend settings. With astroid you have 2 platforms where open graph settings can be managed that are Twitter & Facebook.
+
+In case of Facebook integration, enter the App ID.
+
+![](https://i.imgur.com/Mvi29gm.png)
+
+In case of Twitter integration, add the username & select the card type.
+
+![](https://i.imgur.com/zZKKSND.png)
+
+# How to set the Custom type comment system for Blogs/Articles in Astroid
+
+As recommended by you guys we have now added the Custom comment option in the Astroid, wherein you can choose your type for the comments under blogs & articles apart from the different types available.
+In this you can create your own comments php file and display it on the frontend. The steps to create that file is as follows:
+
+1. Create a default_comments.php file on the following path: JOOMLA_ROOT/templates/YOUR_TEMPLATE/html/frontend/blog/modules
+2. After creating the file just choose comments as Custom. And it’s done!
+
+![](https://i.imgur.com/p1ch7rq.png)

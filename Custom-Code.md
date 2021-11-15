@@ -8,8 +8,12 @@ In this Astroid Section, you can paste your tracking code to get started trackin
 # Before `</head>`
 Here in this section you can write internal JS which will render before </head> tag.
 
+![](https://i.imgur.com/8pK3CUl.jpeg)
+
 # Before `</body>`
 Here in this section you can write internal JS which will render before </body> tag.
+
+![](https://i.imgur.com/HxHSNwm.jpeg)
 
 # Custom CSS
 1. **Custom CSS**

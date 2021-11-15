@@ -18,9 +18,13 @@ Here in this section you can write internal JS which will render before </body> 
 # Custom CSS
 1. **Custom CSS**
 
+![](https://i.imgur.com/XiKTKOl.jpeg)
+
 Here in this section you can write internal CSS.
 
 2. **Custom CSS Files**
+
+![](https://i.imgur.com/8aKMfkO.jpeg)
 
 In this section you can link your external CSS Files.
 

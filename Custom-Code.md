@@ -5,10 +5,10 @@ The Analytics tracking code may be directly added directly to the HTML of each p
 
 In this Astroid Section, you can paste your tracking code to get started tracking the activity of your website users
 
-# Before </head>
+# Before `</head>`
 Here in this section you can write internal JS which will render before </head> tag.
 
-# Before </body>
+# Before `</body>`
 Here in this section you can write internal JS which will render before </body> tag.
 
 # Custom CSS
